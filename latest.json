@@ -1,23 +1,23 @@
 {
-  "version": "2.0.6",
-  "notes": "Yoinky 2.0.6: a torrent that reaches Yoinky by itself (from the browser, the system or a copy) is offered once, recognised by what it is rather than its address, so it can't keep coming back.",
-  "pub_date": "2026-11-19T21:45:57Z",
+  "version": "2.0.7",
+  "notes": "Yoinky 2.0.7: when YouTube stops offering a video (\"Requested format is not available\"), Yoinky tries other ways in, updates its YouTube tool, and explains plainly if it still can't.",
+  "pub_date": "2026-11-27T11:08:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTmxGVHF2MkpIS3NwNmhMSnZ3QUxqK2dJSWZQRlZxeW42QzN0dC9zNm1uNHRpa0RKK0M3bDR6eEVlZW9xeXZ2Wk9JbXBudmZuQXJWeDdZaW83aUFQUEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTI0NzU3CWZpbGU6WW9pbmt5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuNgpTNjFOUExhN0hPa2QwOTZ0aGczbHJxVkFrY1FPanJmb3FoRWcvL3V5eHFtVzdnL3FMeXpPcldnSXhnTk1taThkaUR6Mk4wN0wwZXZCWlIxWWpQeGFDdz09Cg==",
-      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.6/Yoinky_2.0.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTm9oTG5xUEt4blhZSXovd3dkRWtZdVNKVUlNdkYrTmZLOWJNMnZxazd6QW0xVGxnblJzZjBwRXVtZlNUQ1lGMmJsN1I0RzZlRkhJenZPSXY1cmxIcWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc3NzAzCWZpbGU6WW9pbmt5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuNwptNXBLMXVWQmtRdlFsdkZtYmFtSmFsRmlLLzcvbGxFRVF3K2hZaDRYdHowdEc5TnBMcUZ1Z1lQVEJMRmg2emErMit2aUJ6L3dMMVBPa1hyZ09ZMzFEUT09Cg==",
+      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.7/Yoinky_2.0.7_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTmxGVHF2MkpIS3NwNmhMSnZ3QUxqK2dJSWZQRlZxeW42QzN0dC9zNm1uNHRpa0RKK0M3bDR6eEVlZW9xeXZ2Wk9JbXBudmZuQXJWeDdZaW83aUFQUEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTI0NzU3CWZpbGU6WW9pbmt5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuNgpTNjFOUExhN0hPa2QwOTZ0aGczbHJxVkFrY1FPanJmb3FoRWcvL3V5eHFtVzdnL3FMeXpPcldnSXhnTk1taThkaUR6Mk4wN0wwZXZCWlIxWWpQeGFDdz09Cg==",
-      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.6/Yoinky_2.0.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTm9oTG5xUEt4blhZSXovd3dkRWtZdVNKVUlNdkYrTmZLOWJNMnZxazd6QW0xVGxnblJzZjBwRXVtZlNUQ1lGMmJsN1I0RzZlRkhJenZPSXY1cmxIcWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc3NzAzCWZpbGU6WW9pbmt5LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuNwptNXBLMXVWQmtRdlFsdkZtYmFtSmFsRmlLLzcvbGxFRVF3K2hZaDRYdHowdEc5TnBMcUZ1Z1lQVEJMRmg2emErMit2aUJ6L3dMMVBPa1hyZ09ZMzFEUT09Cg==",
+      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.7/Yoinky_2.0.7_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTmpQN0FLQlZUQnFidHp0S2FmQ1U0Z3ZKVzVBb2t4Z3hmTis5dzQ4U2s0NkQzWU9GNHFrbUswb0x4QVlKVEdkRWJwVUIwbEpybGNZMDJTdHV1QU1kV0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTI0MDY4CWZpbGU6WW9pbmt5XzIuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNgprVmhiZDJJOUlGWHV2MllSVjROWTZDclVWWDVuS1BVSkV1elQ3aWFBNVJMTnYxODdyNnVpWlpIbmN3WXBHVDl5a3oyNm5uaFNHcVd2ZjVCOEQ0OUZBdz09Cg==",
-      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.6/Yoinky_2.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTm5kWllWd0hLbm5Nc3NrUlBWdTBySjQxbllEbW16VUdPK0hHUUR5WTlkOFZUWVJ3S0ZNMnBQVlA2VlpRK2hqU3BITzZjRUJVaG9raFE1aHZsM0ZCeHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc4MTk3CWZpbGU6WW9pbmt5XzIuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNwpTeVRjbVBhUUQ3aStwRS8vWG44a1c1Z2ZJSFVXSWE1UWQxYnJiUTlGcWpqNkExeFZ6cVU2T3hZdTY5U2RyeFZlTjJMY1pwM0pkZTNNQ3RpVmhWRHREUT09Cg==",
+      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.7/Yoinky_2.0.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTmpQN0FLQlZUQnFidHp0S2FmQ1U0Z3ZKVzVBb2t4Z3hmTis5dzQ4U2s0NkQzWU9GNHFrbUswb0x4QVlKVEdkRWJwVUIwbEpybGNZMDJTdHV1QU1kV0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTI0MDY4CWZpbGU6WW9pbmt5XzIuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNgprVmhiZDJJOUlGWHV2MllSVjROWTZDclVWWDVuS1BVSkV1elQ3aWFBNVJMTnYxODdyNnVpWlpIbmN3WXBHVDl5a3oyNm5uaFNHcVd2ZjVCOEQ0OUZBdz09Cg==",
-      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.6/Yoinky_2.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWG9CREFRZkRzTm5kWllWd0hLbm5Nc3NrUlBWdTBySjQxbllEbW16VUdPK0hHUUR5WTlkOFZUWVJ3S0ZNMnBQVlA2VlpRK2hqU3BITzZjRUJVaG9raFE1aHZsM0ZCeHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc4MTk3CWZpbGU6WW9pbmt5XzIuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNwpTeVRjbVBhUUQ3aStwRS8vWG44a1c1Z2ZJSFVXSWE1UWQxYnJiUTlGcWpqNkExeFZ6cVU2T3hZdTY5U2RyeFZlTjJMY1pwM0pkZTNNQ3RpVmhWRHREUT09Cg==",
+      "url": "https://github.com/Vinayakg0yal/yoinky-releases/raw/main/updates/2.0.7/Yoinky_2.0.7_x64-setup.exe"
     }
   }
 }
